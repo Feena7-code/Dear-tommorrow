@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Wall | Dear Tomorrow</title>
+    <link rel="stylesheet" href="memories.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">Dear Tomorrow<span>.</span></a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="letters.html">Write a Letter</a>
+            <a href="time-capsule.html">Time Capsule</a>
+            <a href="#wall">Memory Wall</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <p class="eyebrow">A COLLECTION OF LITTLE MOMENTS</p>
+        <h1>Our little <span>memories...</span></h1>
+        <p>
+            Some moments deserve more than a place in your mind.
+            Give them a place on your wall.
+        </p>
+
+        <a href="#wall" class="hero-button">Explore Your Memories ↓</a>
+    </header>
+
+    <section class="intro">
+        <span class="flower">✿</span>
+        <h2>A wall full of yesterday.</h2>
+        <p>
+            Pin your favourite moments, connect the stories,
+            and keep the little things close to your heart.
+        </p>
+    </section>
+
+    <main>
+        <section class="wall-section" id="wall">
+
+            <div class="section-heading">
+                <p class="eyebrow">YOUR PERSONAL MEMORY BOARD</p>
+                <h2>The Memory Wall</h2>
+                <p>Every picture has a story. Every thread has a connection.</p>
+            </div>
+
+            <div class="wall-tools">
+                <button id="addMemoryBtn" class="add-button">
+                    + Add a Memory
+                </button>
+
+                <div class="zoom-controls">
+                    <button id="zoomOut" aria-label="Zoom out">−</button>
+                    <span id="zoomValue">100%</span>
+                    <button id="zoomIn" aria-label="Zoom in">+</button>
+                    <button id="resetBoard">Reset View</button>
+                </div>
+            </div>
+
+            <p class="drag-note">✧ Drag the board to explore your memories ✧</p>
+
+            <div class="board-viewport" id="boardViewport">
+                <div class="board-content" id="boardContent">
+
+                    <svg class="thread-layer" id="threadLayer">
+                    </svg>
+
+                    <div class="memory-grid" id="memoryGrid">
+                        <div class="wall-empty">
+                            <span>✿</span>
+                            <h3>Your wall is waiting.</h3>
+                            <p>Add your first memory to begin your collection.</p>
+                        </div>
+                    </div>
+
+                    <div class="board-decoration decoration-one">✿</div>
+                    <div class="board-decoration decoration-two">♡</div>
+                    <div class="board-decoration decoration-three">✧</div>
+
+                </div>
+            </div>
+
+            <p class="wall-footer-note">
+                A little piece of your story, kept forever.
+            </p>
+
+        </section>
+    </main>
+
+    <!-- ADD / EDIT MEMORY MODAL -->
+
+    <div class="modal" id="memoryModal">
+        <div class="modal-box">
+            <button class="close-button" id="closeMemoryModal">×</button>
+
+            <p class="eyebrow">SAVE A LITTLE MOMENT</p>
+            <h2 id="formHeading">Add a Memory</h2>
+
+            <form id="memoryForm">
+
+                <label for="memoryPhoto">Choose a photo</label>
+                <input type="file" id="memoryPhoto" accept="image/*">
+                <p class="field-note" id="photoNote">
+                    Choose a photo from your device.
+                </p>
+
+                <div class="photo-preview" id="photoPreview">
+                    <span>Your photo preview will appear here</span>
+                </div>
+
+                <label for="memoryTitle">Memory title</label>
+                <input type="text" id="memoryTitle"
+                    placeholder="A beautiful day..." required>
+
+                <div class="form-row">
+                    <div>
+                        <label for="memoryDate">Date</label>
+                        <input type="date" id="memoryDate" required>
+                    </div>
+
+                    <div>
+                        <label for="memoryLocation">Location</label>
+                        <input type="text" id="memoryLocation"
+                            placeholder="Where was it?">
+                    </div>
+                </div>
+
+                <label for="memoryDescription">Your story</label>
+                <textarea id="memoryDescription"
+                    placeholder="Write what made this moment special..."
+                    required></textarea>
+
+                <label for="relatedMemory">Connect with another memory</label>
+                <select id="relatedMemory">
+                    <option value="">No connection</option>
+                </select>
+
+                <p class="field-note">
+                    A red thread will connect these two memories on your wall.
+                </p>
+
+                <button type="submit" class="save-button" id="saveMemoryBtn">
+                    Pin My Memory ✿
+                </button>
+
+                <p class="form-note" id="formNote"></p>
+
+            </form>
+        </div>
+    </div>
+
+    <!-- MEMORY DETAILS MODAL -->
+
+    <div class="modal" id="detailModal">
+        <div class="detail-box">
+            <button class="close-button" id="closeDetailModal">×</button>
+
+            <img src="" alt="Memory photograph" id="detailImage">
+
+            <div class="detail-content">
+                <p class="eyebrow">A MOMENT TO REMEMBER</p>
+                <h2 id="detailTitle"></h2>
+                <p class="detail-meta" id="detailMeta"></p>
+                <p class="detail-description" id="detailDescription"></p>
+                <p class="detail-connection" id="detailConnection"></p>
+
+                <div class="detail-buttons">
+                    <button id="editMemoryBtn">Edit Memory</button>
+                    <button id="deleteMemoryBtn">Delete Memory</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-flower">✿</div>
+        <h2>Dear Tomorrow.</h2>
+        <p>Keep the moments. Keep the memories.</p>
+        <a href="index.html">← Back to Home</a>
+        <p class="copyright">Made with love · Dear Tomorrow</p>
+    </footer>
+
+    <script src="memories.js"></script>
+</body>
+</html>

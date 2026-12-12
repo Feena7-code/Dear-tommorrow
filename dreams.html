@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Future Dreams | Dear Tomorrow</title>
+    <link rel="stylesheet" href="dreams.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="topbar">
+    <a href="index.html" class="logo">Dear Tomorrow<span>.</span></a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="letters.html">Letters</a>
+        <a href="time-capsule.html">Time Capsule</a>
+        <a href="memories.html">Memories</a>
+        <a href="journal.html">Journal</a>
+        <a href="dreams.html" class="active">Dreams</a>
+    </nav>
+    <a href="#dreamBoard" class="nav-button">My Dream Board</a>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <p class="small-title">A LITTLE PLACE FOR BIG DREAMS</p>
+        <h1>One day, <em>I'll live</em><br>the life I imagine.</h1>
+        <p class="hero-text">
+            Every dream starts somewhere. Collect your wishes,
+            connect your plans and create a picture of your future.
+        </p>
+        <a href="#dreamBoard" class="main-button">Explore My Dreams</a>
+    </div>
+    <div class="hero-note">
+        <span>Dear future me,</span>
+        Don't forget all the<br>things you once dreamed of.
+        <small>— With love, me</small>
+    </div>
+    <div class="hero-flower">✿</div>
+</section>
+
+<section class="intro">
+    <p class="small-title">YOUR FUTURE, YOUR STORY</p>
+    <h2>Dream without limits.</h2>
+    <p>
+        From the career you want to build to the places you want to see.
+        This is where every little dream finds a home.
+    </p>
+</section>
+
+<section class="stats">
+    <div class="stat-box">
+        <span id="totalDreams">0</span>
+        <p>Total Dreams</p>
+    </div>
+    <div class="stat-box">
+        <span id="activeDreams">0</span>
+        <p>Still Dreaming</p>
+    </div>
+    <div class="stat-box">
+        <span id="completedDreams">0</span>
+        <p>Dreams Achieved</p>
+    </div>
+</section>
+
+<section class="board-section" id="dreamBoard">
+    <div class="section-heading">
+        <div>
+            <p class="small-title">THE PLACE WHERE IT ALL CONNECTS</p>
+            <h2>My Dream Board</h2>
+            <p class="section-desc">Move your dreams around and connect the ones that belong together.</p>
+        </div>
+        <button class="add-button" id="openForm">+ Add a Dream</button>
+    </div>
+
+    <div class="board-tools">
+        <button id="connectMode">Connect Dreams</button>
+        <button id="autoConnect">Automatic Connections</button>
+        <button id="clearThreads">Clear Connections</button>
+        <span id="boardMessage">Choose two dream cards to connect them.</span>
+    </div>
+
+    <div class="board" id="board">
+        <div class="board-label">MY LITTLE WORLD OF DREAMS ✦</div>
+        <svg id="threadLayer"></svg>
+        <div id="dreamCards"></div>
+        <div class="empty-board" id="emptyBoard">
+            <span>✧</span>
+            <h3>Your dream board is waiting...</h3>
+            <p>Add your first dream and start creating your future.</p>
+            <button class="add-button" id="emptyAdd">Add My First Dream</button>
+        </div>
+    </div>
+    <p class="board-tip">✦ Tip: Drag the cards to arrange them. Select Connect Dreams to make your own red threads.</p>
+</section>
+
+<section class="categories-section">
+    <p class="small-title">EVERY DREAM HAS A PLACE</p>
+    <h2>What do you dream about?</h2>
+
+    <div class="category-grid">
+        <div class="category-card" data-category="My Future Career" role="button" tabindex="0">
+            <span>✧</span><h3>My Future Career</h3><p>The person I want to become.</p>
+        </div>
+        <div class="category-card" data-category="Places to Visit" role="button" tabindex="0">
+            <span>⌖</span><h3>Places to Visit</h3><p>The world I want to explore.</p>
+        </div>
+        <div class="category-card" data-category="Things to Experience" role="button" tabindex="0">
+            <span>♡</span><h3>Things to Experience</h3><p>Moments I want to live.</p>
+        </div>
+        <div class="category-card" data-category="My Life Goals" role="button" tabindex="0">
+            <span>✦</span><h3>My Life Goals</h3><p>Things I want to achieve.</p>
+        </div>
+        <div class="category-card" data-category="Things to Own" role="button" tabindex="0">
+            <span>❀</span><h3>Things to Own</h3><p>Little things I wish to have.</p>
+        </div>
+        <div class="category-card" data-category="Personal Dreams" role="button" tabindex="0">
+            <span>☼</span><h3>Personal Dreams</h3><p>Promises I make to myself.</p>
+        </div>
+        <div class="category-card" data-category="Future Lifestyle" role="button" tabindex="0">
+            <span>✿</span><h3>Future Lifestyle</h3><p>The life I imagine.</p>
+        </div>
+        <div class="category-card" data-category="Someday List" role="button" tabindex="0">
+            <span>☆</span><h3>Someday List</h3><p>Maybe one day, someday.</p>
+        </div>
+    </div>
+</section>
+
+<section class="travel-section" id="categoryDetails">
+    <div>
+        <p class="small-title" id="detailEyebrow">THE WORLD IS WAITING</p>
+        <h2 id="detailHeading">Places I want to see.</h2>
+        <p id="detailDescription">Add your travel dreams to your board and collect the places you hope to visit one day.</p>
+        <button class="outline-button" id="detailAddButton">Add a Travel Dream</button>
+    </div>
+
+    <div class="travel-art" id="detailArt">
+        <div class="stamp" id="detailIcon">✈</div>
+        <span id="detailArtEyebrow">ONE DAY, SOMEWHERE...</span>
+        <h3 id="detailArtTitle">Let's see<br>the world.</h3>
+        <p id="detailArtText">Collect places, not just postcards.</p>
+    </div>
+</section>
+
+<section class="future-letter">
+    <div class="letter-paper">
+        <p class="small-title">A MESSAGE THROUGH TIME</p>
+        <h2>A Letter to Future Me</h2>
+        <p>What do you hope your future self has achieved? What should they never forget?</p>
+        <textarea id="futureLetter" placeholder="Dear future me, I hope you have..."></textarea>
+        <div class="letter-bottom">
+            <span id="letterStatus">Your letter is saved in this browser.</span>
+            <button class="main-button" id="saveLetter">Save My Letter</button>
+        </div>
+    </div>
+</section>
+
+<section class="someday-section">
+    <p class="small-title">NOT NOW, BUT SOMEDAY</p>
+    <h2>My Someday List</h2>
+    <p>Little wishes, unexpected adventures and things you might do one day.</p>
+    <div id="somedayList" class="someday-list"></div>
+</section>
+
+<footer>
+    <h2>Keep dreaming, keep becoming.</h2>
+    <p>Made for every version of you — past, present and future.</p>
+    <a href="index.html">← Back to Dear Tomorrow</a>
+</footer>
+
+<div class="modal" id="dreamModal">
+    <div class="modal-box">
+        <button class="close-modal" id="closeForm">×</button>
+        <p class="small-title">A NEW PAGE IN YOUR STORY</p>
+        <h2 id="formHeading">Add a Dream</h2>
+
+        <form id="dreamForm">
+            <label>Dream Title</label>
+            <input type="text" id="dreamTitle" placeholder="e.g. Study in South Korea" required>
+
+            <label>Category</label>
+            <select id="dreamCategory" required>
+                <option value="My Future Career">My Future Career</option>
+                <option value="Places to Visit">Places to Visit</option>
+                <option value="Things to Experience">Things to Experience</option>
+                <option value="My Life Goals">My Life Goals</option>
+                <option value="Things to Own">Things to Own</option>
+                <option value="Personal Dreams">Personal Dreams</option>
+                <option value="Future Lifestyle">Future Lifestyle</option>
+                <option value="Someday List">Someday List</option>
+            </select>
+
+            <label>Describe Your Dream</label>
+            <textarea id="dreamDescription" placeholder="Write a little about this dream..."></textarea>
+
+            <label>Picture URL (optional)</label>
+            <input type="url" id="dreamImage" placeholder="Paste an image link">
+
+            <div class="form-row">
+                <div>
+                    <label>Target Year</label>
+                    <input type="number" id="dreamYear" placeholder="e.g. 2030" min="2026" max="2100">
+                </div>
+                <div>
+                    <label>Priority</label>
+                    <select id="dreamPriority">
+                        <option>Most Important</option>
+                        <option>Important</option>
+                        <option>Someday</option>
+                    </select>
+                </div>
+            </div>
+
+            <label>Progress</label>
+            <select id="dreamProgress">
+                <option>Not Started</option>
+                <option>In Progress</option>
+                <option>Achieved</option>
+            </select>
+
+            <button type="submit" class="main-button save-dream">Save Dream</button>
+        </form>
+    </div>
+</div>
+
+<script src="dreams.js"></script>
+</body>
+</html>

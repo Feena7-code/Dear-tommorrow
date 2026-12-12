@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time Capsule | Dear Tomorrow</title>
+    <link rel="stylesheet" href="timecapsule.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">Dear Tomorrow<span>.</span></a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="letters.html">Write a Letter</a>
+            <a href="#create">Create Capsule</a>
+            <a href="#myCapsules">My Capsules</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-flower">✿</div>
+        <p class="eyebrow">A MESSAGE FOR ANOTHER DAY</p>
+        <h1>Meet me in the <span>future...</span></h1>
+        <p class="hero-text">
+            Write something today. Seal it away.
+            Let your future self discover it when the time is right.
+        </p>
+        <a href="#create" class="hero-button">Create Your Time Capsule ↓</a>
+        <div class="hero-seal">D</div>
+    </header>
+
+    <section class="intro">
+        <p class="eyebrow">A LITTLE PROMISE TO YOURSELF</p>
+        <h2>Some words are meant for later.</h2>
+        <p>
+            A dream you haven't achieved yet, a thought you don't want
+            to forget, or a message to the person you'll become.
+            Keep it safe until tomorrow arrives.
+        </p>
+    </section>
+
+    <main>
+        <section class="create-section" id="create">
+
+            <div class="section-heading">
+                <p class="eyebrow">YOUR FUTURE MESSAGE</p>
+                <h2>Seal a little moment in time</h2>
+                <p>Choose what you want your future self to read.</p>
+            </div>
+
+            <div class="capsule-layout">
+
+                <div class="form-card">
+                    <form id="capsuleForm">
+
+                        <label for="capsuleTitle">Capsule title</label>
+                        <input type="text" id="capsuleTitle"
+                            placeholder="A message for future me..." required>
+
+                        <label for="savedLetter">Use a saved letter (optional)</label>
+                        <select id="savedLetter">
+                            <option value="">Write a new message instead</option>
+                        </select>
+                        <p class="field-note">
+                            You can also choose a letter you already saved on the
+                            Write a Letter page.
+                        </p>
+
+                        <label for="capsuleMessage">Your message</label>
+                        <textarea id="capsuleMessage"
+                            placeholder="Dear future me..." required></textarea>
+
+                        <label for="openDate">When should it be opened?</label>
+                        <input type="date" id="openDate" required>
+                        <p class="field-note">
+                            Choose a future date. Your capsule will stay locked until then.
+                        </p>
+
+                        <button type="submit" class="seal-button" id="saveCapsule">
+                            Seal My Capsule ✉
+                        </button>
+
+                        <p class="form-note" id="formNote">
+                            Your capsule will be saved in this browser.
+                        </p>
+
+                    </form>
+                </div>
+
+                <div class="capsule-art">
+                    <div class="art-label">A LETTER FROM TODAY</div>
+
+                    <div class="envelope">
+                        <div class="envelope-back"></div>
+                        <div class="envelope-paper">
+                            <span>Dear</span>
+                            <span>Tomorrow...</span>
+                        </div>
+                        <div class="envelope-front"></div>
+                        <div class="wax-seal">D</div>
+                    </div>
+
+                    <p class="art-caption">
+                        "One day, these words will find you."
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="capsules-section" id="myCapsules">
+
+            <div class="section-heading">
+                <p class="eyebrow">YOUR LITTLE TIME COLLECTION</p>
+                <h2>Waiting for tomorrow</h2>
+                <p>Every sealed capsule has a day of its own.</p>
+            </div>
+
+            <div class="capsule-list" id="capsuleList">
+                <div class="empty-state">
+                    <span>✉</span>
+                    <h3>Your time capsules will live here.</h3>
+                    <p>Create your first capsule and give your words a future.</p>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <div class="modal" id="openModal">
+        <div class="modal-content">
+            <button class="close-modal" id="closeModal">×</button>
+            <div class="modal-flower">✿</div>
+            <p class="eyebrow">A MESSAGE FROM YOUR PAST</p>
+            <h2 id="modalTitle">Dear Tomorrow</h2>
+            <p class="modal-date" id="modalDate"></p>
+            <div class="modal-message" id="modalMessage"></div>
+            <p class="modal-ending">With love, from the past. ♡</p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-flower">✿</div>
+        <h2>Dear Tomorrow.</h2>
+        <p>Somewhere in the future, your words are waiting.</p>
+        <a href="index.html">← Back to Home</a>
+        <p class="copyright">Made with love · Dear Tomorrow</p>
+    </footer>
+
+    <script src="timecapsule.js"></script>
+</body>
+</html>

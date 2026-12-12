@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Journal | Dear Tomorrow</title>
+    <link rel="stylesheet" href="journal.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">Dear Tomorrow<span>✿</span></a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="letters.html">Write a Letter</a>
+            <a href="time-capsule.html">Time Capsule</a>
+            <a href="memories.html">Memories</a>
+            <a href="journal.html" class="active">My Journal</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <p class="eyebrow">A LITTLE SPACE JUST FOR YOU</p>
+        <h1>Dear Diary, <span>...</span></h1>
+        <p>
+            A place for your thoughts, little victories,
+            quiet moments and everything in between.
+        </p>
+        <a href="#write-entry" class="hero-button">Write Today's Entry ↓</a>
+        <div class="hero-flower flower-one">✿</div>
+        <div class="hero-flower flower-two">✧</div>
+    </header>
+
+    <section class="welcome-note">
+        <span class="flower">❀</span>
+        <h2>Your thoughts deserve a place.</h2>
+        <p>
+            You don't have to make every day extraordinary.
+            Sometimes, writing about an ordinary day is enough.
+        </p>
+    </section>
+
+    <main>
+        <section class="journal-section" id="write-entry">
+
+            <div class="section-heading">
+                <p class="eyebrow">TODAY'S LITTLE STORY</p>
+                <h2>Open Your Diary</h2>
+                <p>Take a moment. Write whatever is on your mind.</p>
+            </div>
+
+            <div class="journal-layout">
+
+                <div class="writing-paper">
+                    <div class="paper-top">
+                        <span>MY PERSONAL JOURNAL</span>
+                        <span id="todayDate"></span>
+                    </div>
+
+                    <form id="journalForm">
+
+                        <label for="entryTitle">Give today a title</label>
+                        <input
+                            type="text"
+                            id="entryTitle"
+                            placeholder="A day worth remembering..."
+                            required
+                        >
+
+                        <label>How are you feeling today?</label>
+
+                        <div class="mood-options" id="moodOptions">
+                            <button type="button" class="mood" data-mood="Happy">
+                                <span>☀</span> Happy
+                            </button>
+
+                            <button type="button" class="mood" data-mood="Calm">
+                                <span>☁</span> Calm
+                            </button>
+
+                            <button type="button" class="mood" data-mood="Excited">
+                                <span>✧</span> Excited
+                            </button>
+
+                            <button type="button" class="mood" data-mood="Grateful">
+                                <span>♡</span> Grateful
+                            </button>
+
+                            <button type="button" class="mood" data-mood="Thoughtful">
+                                <span>❀</span> Thoughtful
+                            </button>
+
+                            <button type="button" class="mood" data-mood="Tired">
+                                <span>☾</span> Tired
+                            </button>
+                        </div>
+
+                        <label for="entryText">Dear Diary,</label>
+                        <textarea
+                            id="entryText"
+                            placeholder="Today, I want to remember..."
+                            required
+                        ></textarea>
+
+                        <div class="writing-bottom">
+                            <span id="wordCount">0 words</span>
+                            <span>Written with care ♡</span>
+                        </div>
+
+                        <button type="submit" class="save-entry" id="saveEntryBtn">
+                            Save Today's Entry ✿
+                        </button>
+
+                        <p class="form-note" id="formNote"></p>
+
+                    </form>
+                </div>
+
+                <aside class="diary-side">
+                    <div class="side-card quote-card">
+                        <span>✧ A LITTLE REMINDER ✧</span>
+                        <h3>
+                            "Your story doesn't have to be perfect to be beautiful."
+                        </h3>
+                        <p>— A note to yourself</p>
+                    </div>
+
+                    <div class="side-card stats-card">
+                        <span>YOUR JOURNAL</span>
+                        <div class="stat-number" id="totalEntries">0</div>
+                        <p>Little stories saved</p>
+                        <div class="stat-flower">✿</div>
+                    </div>
+                </aside>
+
+            </div>
+        </section>
+
+        <section class="entries-section" id="past-entries">
+
+            <div class="section-heading">
+                <p class="eyebrow">PAGES FROM YOUR PAST</p>
+                <h2>Yesterday's Thoughts</h2>
+                <p>Every entry is a little piece of your story.</p>
+            </div>
+
+            <div class="entries-tools">
+                <input
+                    type="search"
+                    id="searchEntries"
+                    placeholder="Search your diary..."
+                >
+
+                <select id="filterMood">
+                    <option value="">All moods</option>
+                    <option value="Happy">Happy</option>
+                    <option value="Calm">Calm</option>
+                    <option value="Excited">Excited</option>
+                    <option value="Grateful">Grateful</option>
+                    <option value="Thoughtful">Thoughtful</option>
+                    <option value="Tired">Tired</option>
+                </select>
+            </div>
+
+            <div class="entries-list" id="entriesList">
+                <div class="empty-entries">
+                    <span>📖</span>
+                    <h3>Your pages are waiting.</h3>
+                    <p>Save your first diary entry and it will appear here.</p>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- READ ENTRY MODAL -->
+
+    <div class="modal" id="readModal">
+        <div class="read-paper">
+            <button class="close-button" id="closeReadModal">×</button>
+
+            <p class="eyebrow">A PAGE FROM YOUR JOURNAL</p>
+            <h2 id="readTitle"></h2>
+            <p class="read-meta" id="readMeta"></p>
+            <div class="read-mood" id="readMood"></div>
+            <p class="read-text" id="readText"></p>
+        </div>
+    </div>
+
+    <footer>
+        <span>✿</span>
+        <h2>Dear Tomorrow.</h2>
+        <p>Every page holds a little piece of you.</p>
+        <a href="index.html">← Back to Home</a>
+        <p class="copyright">Made with love · Dear Tomorrow</p>
+    </footer>
+
+    <script src="journal.js"></script>
+</body>
+</html>

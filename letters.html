@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Write a Letter | Dear Tomorrow</title>
+    <link rel="stylesheet" href="letters.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">Dear Tomorrow<span>.</span></a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="#write">Write a Letter</a>
+            <a href="#saved">My Letters</a>
+        </div>
+    </nav>
+
+    <header class="page-hero">
+        <div class="hero-decoration">✿</div>
+        <p class="small-heading">A LITTLE SPACE FOR YOUR THOUGHTS</p>
+        <h1>Dear <span>Someone,</span></h1>
+        <p class="hero-text">
+            Some feelings are too special to keep inside.
+            Put them into words and let this paper remember them.
+        </p>
+        <a href="#write" class="hero-button">Start Writing ↓</a>
+    </header>
+
+    <main>
+        <section class="writing-section" id="write">
+
+            <div class="section-heading">
+                <p class="small-heading">YOUR PERSONAL LETTER</p>
+                <h2>Write from the heart</h2>
+                <p>Take your time. There is no right or wrong way to write.</p>
+            </div>
+
+            <div class="editor-layout">
+
+                <div class="editor-box">
+                    <div class="editor-top">
+                        <span>✉ Your Letter</span>
+                        <span class="paper-label">A letter to remember</span>
+                    </div>
+
+                    <form id="letterForm">
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="letterName">Your name</label>
+                                <input type="text" id="letterName"
+                                    placeholder="Write your name..." required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="letterDate">Date</label>
+                                <input type="date" id="letterDate" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="letterTitle">Letter title</label>
+                            <input type="text" id="letterTitle"
+                                placeholder="A little title for your letter..." required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="letterTo">This letter is for</label>
+                            <input type="text" id="letterTo"
+                                placeholder="My future self, someone special..." required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="letterMessage">Your thoughts</label>
+                            <textarea id="letterMessage"
+                                placeholder="Dear someone,
+
+Start writing your thoughts here...
+
+With love," required></textarea>
+                            <div class="word-count">
+                                <span id="charCount">0 characters</span>
+                            </div>
+                        </div>
+
+                        <div class="custom-options">
+                            <div class="form-group">
+                                <label for="paperStyle">Choose paper</label>
+                                <select id="paperStyle">
+                                    <option value="classic">Classic Ivory</option>
+                                    <option value="rose">Dusty Rose</option>
+                                    <option value="parchment">Old Parchment</option>
+                                    <option value="blush">Soft Blush</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="fontStyle">Choose writing style</label>
+                                <select id="fontStyle">
+                                    <option value="serif">Elegant Serif</option>
+                                    <option value="handwritten">Handwritten</option>
+                                    <option value="simple">Simple & Clear</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="editor-buttons">
+                            <button type="submit" class="save-button" id="saveButton">
+                                Save My Letter ✉
+                            </button>
+                            <button type="button" class="clear-button" id="clearButton">
+                                Clear
+                            </button>
+                        </div>
+
+                        <p class="save-note" id="saveNote">
+                            Your letters are saved privately in this browser.
+                        </p>
+
+                    </form>
+                </div>
+
+                <div class="preview-area">
+                    <p class="preview-heading">A LITTLE PREVIEW</p>
+
+                    <div class="letter-paper classic" id="letterPreview">
+                        <div class="preview-flower">✿</div>
+                        <p class="preview-date" id="previewDate">Your date</p>
+                        <h2 id="previewTitle">Your Letter Title</h2>
+                        <p class="preview-to" id="previewTo">Dear Someone,</p>
+                        <p class="preview-message" id="previewMessage">
+                            Your words will appear here as you write...
+                        </p>
+                        <p class="preview-signature" id="previewName">
+                            With love,<br>Your Name
+                        </p>
+                        <div class="preview-seal">D</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="saved-section" id="saved">
+            <div class="section-heading">
+                <p class="small-heading">YOUR LITTLE COLLECTION</p>
+                <h2>Letters you've saved</h2>
+                <p>Every letter holds a piece of a moment.</p>
+            </div>
+
+            <div class="saved-letters" id="savedLetters">
+                <div class="empty-message">
+                    <span>✉</span>
+                    <h3>No letters yet</h3>
+                    <p>Your saved letters will appear here.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-flower">✿</div>
+        <h2>Dear Tomorrow.</h2>
+        <p>Today is a page. Make it worth remembering.</p>
+        <a href="index.html">← Back to Home</a>
+        <p class="copyright">Made with love · Dear Tomorrow</p>
+    </footer>
+
+    <script src="letters.js"></script>
+</body>
+</html>
